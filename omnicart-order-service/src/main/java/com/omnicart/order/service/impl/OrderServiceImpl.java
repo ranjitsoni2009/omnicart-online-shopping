@@ -57,6 +57,7 @@ public class OrderServiceImpl implements IOrderService {
         reserveInventory(cartItems);
 
 
+
         /*
         payment.initiatePayment(order.getId(), order.getOrderNumber(), order.getTotalAmount());
         notification.notify(customerId, order.getId(), order.getOrderStatus());*/
