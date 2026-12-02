@@ -1,3 +1,13 @@
 spring:
   application:
     name: omnicart-notification-service
+
+server:
+  port: 8085
+
+aws:
+  region: ap-south-1
+  ses:
+    sender-email: notifications@omnicart.in
+  sns:
+    sms-type: Transactional
