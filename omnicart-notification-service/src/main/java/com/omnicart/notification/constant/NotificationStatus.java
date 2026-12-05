@@ -5,6 +5,9 @@ package com.omnicart.notification.constant;
  * Author: ranjitsoni2009@gmail.com
  */
 public enum NotificationStatus {
+    PENDING,
+    PROCESSING,
     ACCEPTED,
+    DELIVERED,
     FAILED
 }

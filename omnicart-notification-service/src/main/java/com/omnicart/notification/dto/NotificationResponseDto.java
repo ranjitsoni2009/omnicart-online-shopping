@@ -15,7 +15,7 @@ import java.time.Instant;
 @AllArgsConstructor
 public class NotificationResponseDto {
 
-    private String notificationId;
+    private long notificationId;
     private String referenceId;
     private String channel;
     private String recipient;
