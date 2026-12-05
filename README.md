@@ -40,6 +40,8 @@ Omnicart is a Java/Spring Boot microservices-based online shopping application. 
 ├── omnicart_user_db.mwb
 ├── omnicart_product_db.mwb
 └── omnicart_order_db.mwb
+└── omnicart_payment_db.mwb
+└── omnicart_notification_db.mwb
 ```
 
 Each service is a standalone Gradle project with its own `build.gradle`, wrapper, source code, tests, and database schema assets. HTTP endpoint examples are collected in `Postman-Collection/`.
@@ -66,6 +68,7 @@ CREATE DATABASE omnicart_user_db;
 CREATE DATABASE omnicart_product_db;
 CREATE DATABASE omnicart_order_db;
 CREATE DATABASE omnicart_payment_db;
+CREATE DATABASE omnicart_notification_db;
 ```
 
 The default service configuration expects MySQL on `localhost:3306` with the username `root` and password `root`. Update `application.yaml` or supply environment-specific configuration before running the services.
@@ -76,6 +79,7 @@ Database design files are stored in the repository and service-specific `db_sche
 - `omnicart-product-service/db_schema/`
 - `omnicart-order-service/db_schema/`
 - `omnicart-payment-service/db_schema/`
+- `omnicart-notification-service/db_schema/`
 
 ## Prerequisites
 
